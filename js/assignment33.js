@@ -1,0 +1,44 @@
+// start writing your code here. When you are done, try saving it into assignment33.js file.
+
+let numbers=[1,2,3,4,5,6,7,8,9]
+
+for(let i=0;i<numbers.length;i++){
+    let number=numbers[i]
+
+    if(number===1){
+        console.log(number +"st")
+    }
+
+   else if(number===2){
+        console.log(number +"nd")
+    }
+
+    else if(number===3){
+        console.log(number +"rd")
+    }
+
+    else if(number===4){
+        console.log(number +"th")
+    }
+
+     else if(number===5){
+        console.log(number +"th")
+    }
+
+     else if(number===6){
+        console.log(number +"th")
+    }
+
+     else if(number===7){
+        console.log(number +"th")
+    }
+
+     else if(number===8){
+        console.log(number +"th")
+    }
+
+     else if(number===9){
+        console.log(number +"th")
+    }
+
+}
