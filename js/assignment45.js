@@ -1,9 +1,9 @@
 // start writing your code here. When you are done, try saving it into assignment45.js file.
 
-function car_data(manufacturer,model,...options){
+const car_data=(manufacturer,model,...options)=>{
     let car={
-        manufacturer:manufacturer,
-        model:model
+        manufacturer,
+        model
     }
      for (let i = 0; i < options.length; i += 2) {
         let key = options[i]

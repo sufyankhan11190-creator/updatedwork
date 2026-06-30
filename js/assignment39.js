@@ -1,10 +1,9 @@
 // start writing your code here. When you are done, try saving it into assignment39.js file.
 
-function city_country(city="karachi",country="pakistan"){
-    console.log(city+","+country)
+const city_country = (city,country)=>{
+    return `${city},${country}`
+
 }
-city_country()
-
-city_country("delhi","india")
-
-city_country("tokyo","japan")
+console.log(city_country("karachi","pakistan"))
+console.log(city_country("lahore","pakistan"))
+console.log(city_country("dhaka","bangladesh"))

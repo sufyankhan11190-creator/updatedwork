@@ -1,17 +1,16 @@
 // start writing your code here. When you are done, try saving it into assignment42.js file.
-
 let magicians = ["Ali", "Zain", "Ahmed"]
 
-function make_great(magicians) {
-    for (let i = 0; i < magicians.length; i++) {
-        magicians[i] = magicians[i] + " the Great"
-    }
+const make_great = (magicians)=> {
+    magicians[0] = magicians[0] + " the Great"
+    magicians[1] = magicians[1] + " the Great"
+    magicians[2] = magicians[2] + " the Great"
 }
 
-function show_magicians(magicians) {
-    for (let i = 0; i < magicians.length; i++) {
-        console.log(magicians[i])
-    }
+const show_magicians = (magicians)=> {
+    console.log(magicians[0])
+    console.log(magicians[1])
+    console.log(magicians[2])
 }
 
 make_great(magicians)

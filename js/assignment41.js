@@ -2,10 +2,11 @@
 
 let magicians = ["Ali", "Zain", "Ahmed"]
 
-function show_magicians(magicians) {
-    for (let i = 0; i < magicians.length; i++) {
-        console.log(magicians[i]);
+const show_magicians=(magicians)=> {
+    console.log(magicians[0])
+    console.log(magicians[1])
+    console.log(magicians[2])
     }
-}
+
 
 show_magicians(magicians)

@@ -1,15 +1,13 @@
 // start writing your code here. When you are done, try saving it into assignment40.js file.
 
-function make_album(artist, title, tracks) {
+const make_album = (artist, title,tracks)=> {
   let album = {
-    artist: artist,
-    title: title
+  artist,
+   title
   };
-
-  if (tracks !== undefined) {
-    album.tracks = tracks
-  }
-
+if(tracks!==undefined){
+  album.tracks =tracks
+}
   return album
 }
 

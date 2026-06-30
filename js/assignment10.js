@@ -13,6 +13,6 @@ console.log(message)
 // This program displays my favorite number.
  
 let num = 12
-let message =("my favourite number is " + num)
-console.log(message)
+let msg =("my favourite number is " + num)
+console.log(msg)
 

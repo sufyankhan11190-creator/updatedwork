@@ -2,29 +2,15 @@
 
 let magicians = ["Ali", "Zain", "Ahmed"];
 
-
-function make_great(magicians) {
-    let greatMagicians = []
-
-    for (let i = 0; i < magicians.length; i++) {
-        greatMagicians.push(magicians[i] + " the Great")
-    }
-
-    return greatMagicians;
+const make_great=(magicians)=>{
+return magicians.map(name=>name + " the great")
 }
 
-// Function to show magicians
-function show_magicians(magicians) {
-    for (let i = 0; i < magicians.length; i++) {
-        console.log(magicians[i])
-    }
+const showmagicians=(magicians)=>{
+    console.log(magicians)
 }
 
-// Create a copy and make great magicians
-let greatMagicians = make_great([...magicians])
-
-console.log("Original Magicians:")
-show_magicians(magicians)
-
-console.log("\nGreat Magicians:")
-show_magicians(greatMagicians)
+let greatmagicians = make_great([...magicians]) 
+ 
+showmagicians(magicians)
+showmagicians(greatmagicians)

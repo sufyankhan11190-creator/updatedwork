@@ -1,8 +1,9 @@
 // start writing your code here. When you are done, try saving it into assignment36.js file.
 
-function make_shirt(size, message) {
-    console.log("The shirt size is " + size + " and the message is: " + message)
-}
+const make_shirt=((size,message)=>{ 
+    console.log(`the size of shirt is ${size} and the messaage is "${message}`)
+})
+   
 
 
 make_shirt("Medium", "I Love JavaScript")
